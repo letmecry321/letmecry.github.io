@@ -119,3 +119,8 @@ a:visited, a:focus {
 a:hover {
 	color: #263238;
 } 
+
+#boo {
+  display: flex;
+  padding: 20px; 
+}
