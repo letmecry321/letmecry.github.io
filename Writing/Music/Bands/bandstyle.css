@@ -123,4 +123,6 @@ a:hover {
 #boo {
   display: flex;
   padding: 20px; 
+  overflow: hidden;
+  height: 100%; 
 }
