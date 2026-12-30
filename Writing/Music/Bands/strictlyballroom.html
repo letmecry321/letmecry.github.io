@@ -7,7 +7,9 @@
 		<title>letmecry : strictlyballroom</title>
 		<style> body {background-image: url("https://letmecry.com/Textures/dgrey034.jpg")}
 		#bio {
-			overflow: auto;
+			flex: 1;           /* Take remaining space */
+  			overflow-y: auto;  /* Enable vertical scroll */
+  			min-height: 0;     /* REQUIRED: override default min-height: auto */
 		}
 		#boo {
 			flex: 1;           /* Take remaining space */
