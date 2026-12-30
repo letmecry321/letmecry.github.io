@@ -4,6 +4,10 @@
 	 overflow: auto;
 }
 
+#bio {
+	padding: 2px;
+}
+
 main {
 	padding: 1vh;
 }
