@@ -121,8 +121,7 @@ a:hover {
 } 
 
 #boo {
-  display: flex;
-  padding: 20px; 
-  overflow: hidden;
-  height: 100%; 
+			flex: 1;           /* Take remaining space */
+  			overflow-y: auto;  /* Enable vertical scroll */
+ 			min-height: 0;     /* REQUIRED: override default min-height: auto */
 }
